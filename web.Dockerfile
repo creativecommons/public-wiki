@@ -20,6 +20,7 @@ RUN set -o errexit -o nounset \
         apache2 \
         apache2-utils \
         ca-certificates \
+        curl \
         git \
         imagemagick \
         ipv6calc \
