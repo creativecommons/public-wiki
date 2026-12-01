@@ -213,7 +213,7 @@ append '# CDN caching'
 
 # https://www.mediawiki.org/wiki/Manual:$wgCdnMaxAge
 echo 'mw: Configure cache timeout ($wgCdnMaxAge)'
-append '$wgCdnMaxAge = 3600;  # 1 hour'
+append '$wgCdnMaxAge = 86400;  # 1 day'
 
 # https://www.mediawiki.org/wiki/Manual:$wgUseCdn
 echo 'mw: Enable CDN ($wgUseCdn)'
