@@ -20,11 +20,9 @@ RUN set -o errexit -o nounset \
         apache2 \
         apache2-utils \
         ca-certificates \
-        curl \
         git \
         imagemagick \
         ipv6calc \
-        less \
         libapache2-mod-php \
         mariadb-client \
         mediawiki \
@@ -41,10 +39,8 @@ RUN set -o errexit -o nounset \
         php-mysql \
         php-xml \
         php-zip \
-        ripgrep \
         rsync \
         unzip \
-        vim \
     && DEBIAN_FRONTEND=noninteractive apt-get clean --quiet \
     && rm --recursive --force /var/lib/apt/lists/* \
     && update-ca-certificates
